@@ -1,0 +1,12 @@
+node_modules/
+.superpowers/
+docs/
+.env
+data/config.json
+data/cookies.json
+data/sessions/
+*.qr-*.tmp
+*.qr-*.bak
+data/*.log
+*.log
+backups/

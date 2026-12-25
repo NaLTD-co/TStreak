@@ -1,0 +1,23 @@
+{
+  "name": "tiktok-streak-bot-node",
+  "version": "1.0.0",
+  "description": "Node.js TikTok DM streak scheduler with terminal QR login.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "oneshot": "node index.js --oneshot",
+    "force": "node index.js --force",
+    "login:qr": "node scripts/login-qr.js",
+    "login:manual": "node scripts/login-manual.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "ws": "^8.23.4"
+  }
+}

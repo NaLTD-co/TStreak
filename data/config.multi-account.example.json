@@ -1,0 +1,27 @@
+{
+  "ACCOUNTS": [
+    {
+      "ID": "alpha",
+      "NAME": "Contoh akun Alpha",
+      "COOKIES_FILE": "E:\\Programs codes\\tiktok-streak-bot-node-main\\data\\cookies.json.qr-3b78832d-5c7d-4fd3-981d-e824ec6ad55a.bak",
+      "TARGET_USERS": ["user_example_alpha"],
+      "MESSAGE_TO_SEND": "🔥",
+      "TARGET_SEND_TIME_HM": [7, 30]
+    },
+    {
+      "ID": "beta",
+      "NAME": "Contoh akun Beta",
+      "COOKIES_FILE": "E:\\Programs codes\\tiktok-streak-bot-node-main\\data\\cookies.json.qr-0a161e8b-1eab-4861-877e-ec1f05caf586.bak",
+      "TARGET_USERS": ["user_example_beta"],
+      "MESSAGE_TO_SEND": "Selamat sore!",
+      "TARGET_SEND_TIME_HM": [18, 45]
+    }
+  ],
+  "LOG_FILENAME": "data/tiktok_bot.log",
+  "TEST_MODE": false,
+  "TELEGRAM_BOT_TOKEN": "8385410266:AAFT_24xVtVafz9iqxqy2TaPeYHrhUOtO-I",
+  "TELEGRAM_ADMIN_IDS": [
+    0
+  ],
+  "TELEGRAM_NOTIFY": true
+}
